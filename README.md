@@ -8,7 +8,7 @@ Iz ovog direktorijuma pokreni `python -m http.server 3000` i otvori [localhost:3
 
 ## GitHub Pages
 
-Postavi sadržaj ovog direktorijuma u koren grane `main` javnog repozitorijuma `lerdeljan17/zoran-erdeljan`. U **Settings → Pages** pod **Build and deployment** izaberi **Deploy from a branch**, zatim `main` i `/ (root)`. Sačekaj da GitHub Pages prijavi uspešnu objavu. Planirana adresa je `https://lerdeljan17.github.io/zoran-erdeljan/`.
+Postavi sadržaj ovog direktorijuma u koren grane `main` javnog repozitorijuma `zoranerdeljan/zoranerdeljan.github.io`. U **Settings → Pages** pod **Build and deployment** izaberi **Deploy from a branch**, zatim `main` i `/ (root)`. Sačekaj da GitHub Pages prijavi uspešnu objavu. Javna adresa je `https://zoranerdeljan.github.io/`.
 
 Pri promeni javne adrese ažuriraj kanonske adrese, URL-ove za deljenje i strukturirane podatke u HTML stranicama, kao i adrese u `sitemap.xml` i `robots.txt`.
 

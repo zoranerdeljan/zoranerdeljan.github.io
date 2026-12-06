@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://lerdeljan17.github.io/zoran-erdeljan/sitemap.xml
+Sitemap: https://zoranerdeljan.github.io/sitemap.xml
