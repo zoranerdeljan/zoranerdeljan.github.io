@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://zoranerdeljan.github.io/</loc><lastmod>2026-12-07</lastmod><image:image><image:loc>https://zoranerdeljan.github.io/assets/maestro-naslovna.webp</image:loc></image:image></url>
+  <url><loc>https://zoranerdeljan.github.io/</loc><lastmod>2026-12-10</lastmod><image:image><image:loc>https://zoranerdeljan.github.io/assets/maestro-naslovna.webp</image:loc></image:image></url>
   <url>
     <loc>https://zoranerdeljan.github.io/projekti/lady-gita-yacht/</loc>
     <image:image><image:loc>https://zoranerdeljan.github.io/assets/fotografije/lady-gita-yacht/01.webp</image:loc></image:image>
@@ -1109,4 +1109,50 @@
     <image:image><image:loc>https://zoranerdeljan.github.io/assets/fotografije/restaurant-fitz/30.webp</image:loc></image:image>
     <image:image><image:loc>https://zoranerdeljan.github.io/assets/fotografije/restaurant-fitz/31.webp</image:loc></image:image>
   </url>
+  <url><loc>https://zoranerdeljan.github.io/en/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/apartment-in-belgrade-1/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/apartment-in-belgrade-2/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/apartment-in-split/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/balzac/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/biblioteka/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/breadco-decanska/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/breadco-nusiceva/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/bunar/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/cafe-simbol/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/caffe-inn/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/ceger-skerliceva/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/cinecita/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/djordje/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/dorian-gray/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/duomo/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/fabrique/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/frans/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/fruska-gora-weekend-house/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/hotel-balkan/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/k-s-e-t/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/kandahar/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/kazamat/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/kod-brke/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/kod-brke-banja-luka/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/lady-gita-yacht/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/le-petit-bar/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/life-is-good-yacht/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/mac-tire-pub/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/maduro/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/maestro-grill-club/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/mala-stanica/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/mala-stanica-mercator/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/mendoza/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/monin-bar/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/muha-bar/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/na-cosku/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/ok-no/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/oko/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/perovic-residence/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/rammbock/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/restaurant-fitz/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/restaurant-rossini/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/splav-leonardo/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/terminal/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/vintage/</loc></url>
 </urlset>

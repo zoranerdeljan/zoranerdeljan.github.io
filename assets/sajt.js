@@ -1,3 +1,17 @@
+const languageLink = document.querySelector("[data-language-switch]");
+
+function syncLanguageLink() {
+  const alternate = new URL(languageLink.href);
+  alternate.search = window.location.search;
+  alternate.hash = window.location.hash;
+  languageLink.href = alternate.href;
+}
+
+if (languageLink) {
+  syncLanguageLink();
+  window.addEventListener("hashchange", syncLanguageLink);
+}
+
 const grid = document.querySelector(".archive .project-grid");
 
 if (grid) {
@@ -9,6 +23,9 @@ if (grid) {
   const empty = document.querySelector("#bez-rezultata");
   const status = document.querySelector("#rezultati");
   const heading = document.querySelector("#projekti-naslov");
+  const resultMessages = document.documentElement.lang === "en"
+    ? { selection: "Showing 6 of {count} projects.", total: "Projects found: {count}." }
+    : { selection: "Prikazano 6 od {count} projekata.", total: "Broj projekata: {count}." };
   const pageUrl = new URL(window.location.href);
   const locationParam = pageUrl.searchParams.get("lokacija");
   const categoryParam = pageUrl.searchParams.get("vrsta");
@@ -37,7 +54,8 @@ if (grid) {
 
     more.hidden = !showSelection || matches <= 6;
     empty.hidden = matches > 0;
-    status.textContent = showSelection ? `Prikazano 6 od ${matches} projekata.` : `Broj projekata: ${matches}.`;
+    const resultMessage = showSelection ? resultMessages.selection : resultMessages.total;
+    status.textContent = resultMessage.replace("{count}", matches);
   }
 
   function selectProjects() {
@@ -48,6 +66,7 @@ if (grid) {
     if (category !== "sve") url.searchParams.set("vrsta", category);
     if (locationSelect.value !== "sve") url.searchParams.set("lokacija", locationSelect.value);
     window.history.replaceState(null, "", url);
+    if (languageLink) syncLanguageLink();
     renderProjects();
   }
 
@@ -70,8 +89,8 @@ if (grid) {
       event.preventDefault();
       category = "sve";
       locationSelect.value = link.dataset.place;
-      selectProjects();
       window.history.replaceState(null, "", "#projekti");
+      selectProjects();
       heading.focus();
       heading.scrollIntoView({ block: "start" });
     });
