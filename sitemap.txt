@@ -44,6 +44,7 @@ https://zoranerdeljan.github.io/projekti/fruska-gora-weekend-house/
 https://zoranerdeljan.github.io/projekti/breadco-decanska/
 https://zoranerdeljan.github.io/projekti/breadco-nusiceva/
 https://zoranerdeljan.github.io/projekti/restaurant-fitz/
+https://zoranerdeljan.github.io/projekti/grazioso/
 https://zoranerdeljan.github.io/en/
 https://zoranerdeljan.github.io/en/projects/apartment-in-belgrade-1/
 https://zoranerdeljan.github.io/en/projects/apartment-in-belgrade-2/
@@ -63,6 +64,7 @@ https://zoranerdeljan.github.io/en/projects/duomo/
 https://zoranerdeljan.github.io/en/projects/fabrique/
 https://zoranerdeljan.github.io/en/projects/frans/
 https://zoranerdeljan.github.io/en/projects/fruska-gora-weekend-house/
+https://zoranerdeljan.github.io/en/projects/grazioso/
 https://zoranerdeljan.github.io/en/projects/hotel-balkan/
 https://zoranerdeljan.github.io/en/projects/k-s-e-t/
 https://zoranerdeljan.github.io/en/projects/kandahar/

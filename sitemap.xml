@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://zoranerdeljan.github.io/</loc><lastmod>2026-12-10</lastmod><image:image><image:loc>https://zoranerdeljan.github.io/assets/maestro-naslovna.webp</image:loc></image:image></url>
+  <url><loc>https://zoranerdeljan.github.io/</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://zoranerdeljan.github.io/assets/maestro-naslovna.webp</image:loc></image:image></url>
   <url>
     <loc>https://zoranerdeljan.github.io/projekti/lady-gita-yacht/</loc>
     <image:image><image:loc>https://zoranerdeljan.github.io/assets/fotografije/lady-gita-yacht/01.webp</image:loc></image:image>
@@ -1109,7 +1109,23 @@
     <image:image><image:loc>https://zoranerdeljan.github.io/assets/fotografije/restaurant-fitz/30.webp</image:loc></image:image>
     <image:image><image:loc>https://zoranerdeljan.github.io/assets/fotografije/restaurant-fitz/31.webp</image:loc></image:image>
   </url>
-  <url><loc>https://zoranerdeljan.github.io/en/</loc></url>
+  <url>
+    <loc>https://zoranerdeljan.github.io/projekti/grazioso/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://zoranerdeljan.github.io/assets/fotografije/grazioso/01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://zoranerdeljan.github.io/assets/fotografije/grazioso/02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://zoranerdeljan.github.io/assets/fotografije/grazioso/03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://zoranerdeljan.github.io/assets/fotografije/grazioso/04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://zoranerdeljan.github.io/assets/fotografije/grazioso/05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://zoranerdeljan.github.io/assets/fotografije/grazioso/06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://zoranerdeljan.github.io/assets/fotografije/grazioso/07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://zoranerdeljan.github.io/assets/fotografije/grazioso/08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://zoranerdeljan.github.io/assets/fotografije/grazioso/09.jpg</image:loc></image:image>
+    <image:image><image:loc>https://zoranerdeljan.github.io/assets/fotografije/grazioso/10.jpg</image:loc></image:image>
+    <image:image><image:loc>https://zoranerdeljan.github.io/assets/fotografije/grazioso/11.jpg</image:loc></image:image>
+    <image:image><image:loc>https://zoranerdeljan.github.io/assets/fotografije/grazioso/12.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://zoranerdeljan.github.io/en/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://zoranerdeljan.github.io/en/projects/apartment-in-belgrade-1/</loc></url>
   <url><loc>https://zoranerdeljan.github.io/en/projects/apartment-in-belgrade-2/</loc></url>
   <url><loc>https://zoranerdeljan.github.io/en/projects/apartment-in-split/</loc></url>
@@ -1128,6 +1144,7 @@
   <url><loc>https://zoranerdeljan.github.io/en/projects/fabrique/</loc></url>
   <url><loc>https://zoranerdeljan.github.io/en/projects/frans/</loc></url>
   <url><loc>https://zoranerdeljan.github.io/en/projects/fruska-gora-weekend-house/</loc></url>
+  <url><loc>https://zoranerdeljan.github.io/en/projects/grazioso/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://zoranerdeljan.github.io/en/projects/hotel-balkan/</loc></url>
   <url><loc>https://zoranerdeljan.github.io/en/projects/k-s-e-t/</loc></url>
   <url><loc>https://zoranerdeljan.github.io/en/projects/kandahar/</loc></url>
